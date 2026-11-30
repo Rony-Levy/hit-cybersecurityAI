@@ -161,7 +161,7 @@ The prompts, Chainlit tool steps, structured outputs, and responses below were c
 
 ## 5. Reproducing the Exercise
 
-1. Navigate to the Lab 3 directory (`labs/lab3 LLM Agent`) and create a local `.env` file containing your API key (do not commit `.env` to Git):
+1. Navigate to the Lab 3 directory (`labs/lab3 LLM Agent`) and create a local `.env` file containing your API key :
    ```env
    API_KEY=your_api_key_here
    ```
